@@ -1,10 +1,3 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-/* ปรับแต่งฟอนต์และการแสดงผลเพิ่มเติม */
-body {
-  font-family: 'Niramit', sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
